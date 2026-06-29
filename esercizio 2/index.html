@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente Segreteria Virtuale</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center mb-4">Assistente Segreteria Virtuale</h1>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <label for="rawText" class="form-label">Testo grezzo:</label>
+                    <textarea class="form-control" id="rawText" rows="8" placeholder="Inserisci qui il testo da trasformare..."></textarea>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="mb-3">
+                    <label for="outputEmail" class="form-label">Email generata:</label>
+                    <textarea class="form-control" id="outputEmail" rows="8" readonly></textarea>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mb-4">
+            <div class="col-md-4">
+                <label for="toneSelect" class="form-label">Tono:</label>
+                <select class="form-select" id="toneSelect">
+                    <option value="formale">Formale</option>
+                    <option value="cordiale">Cordiale</option>
+                    <option value="fermo-sollecito">Fermo/Sollecito</option>
+                    <option value="interno">Interno/Colleghi</option>
+                </select>
+            </div>
+            
+            <div class="col-md-4">
+                <label for="lengthSelect" class="form-label">Lunghezza:</label>
+                <select class="form-select" id="lengthSelect">
+                    <option value="breve">Breve/Diretta</option>
+                    <option value="media">Media</option>
+                    <option value="dettagliata">Dettagliata</option>
+                </select>
+            </div>
+            
+            <div class="col-md-4">
+                <label for="emojiSelect" class="form-label">Emoji:</label>
+                <select class="form-select" id="emojiSelect">
+                    <option value="no">No</option>
+                    <option value="si">Sì</option>
+                    <option value="necessarie">Solo se necessarie</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="d-flex gap-2">
+            <button id="generateBtn" class="btn btn-primary">Genera Email</button>
+            <button id="copyBtn" class="btn btn-outline-secondary">Copia negli appunti</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="assets/main.js" defer></script>
+</body>
+</html>

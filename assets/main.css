@@ -1,0 +1,181 @@
+/* Stili base per il chatbot Mistral AI */
+
+/* Reset e impostazioni di base */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Tema scuro */
+.dark-theme {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.dark-theme .bg-light {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0;
+    border-color: #333;
+}
+
+.dark-theme .text-muted {
+    color: #888 !important;
+}
+
+.dark-theme header.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.dark-theme footer.bg-light {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+
+.dark-theme #messages > div > div.bg-light {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+/* Header */
+header {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Area messaggi */
+#chat-container {
+    background-color: #f8f9fa;
+}
+
+.dark-theme #chat-container {
+    background-color: #121212;
+}
+
+#messages {
+    min-height: 100%;
+}
+
+/* Messaggi utente e assistente */
+#messages .d-flex {
+    width: 100%;
+}
+
+#messages .bg-primary {
+    border-radius: 18px 18px 0 18px;
+    word-wrap: break-word;
+}
+
+#messages .bg-light {
+    border-radius: 18px 18px 18px 0;
+    word-wrap: break-word;
+}
+
+/* Input utente */
+#user-input {
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-size: 16px;
+}
+
+#user-input:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+#send-btn {
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+#send-btn:disabled {
+    opacity: 0.65;
+}
+
+/* Pulsante tema */
+#theme-toggle {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+/* Indicatore di caricamento */
+#loading-indicator {
+    z-index: 1050;
+}
+
+#loading-indicator .spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.25em;
+}
+
+/* Messaggio di errore */
+#error-message {
+    z-index: 1050;
+    max-width: 400px;
+    white-space: pre-wrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #messages .bg-primary,
+    #messages .bg-light {
+        max-width: 90% !important;
+    }
+    
+    header h1 {
+        font-size: 1.25rem;
+    }
+}
+
+/* Scrollbar personalizzata */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c0c0c0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a0a0a0;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb {
+    background: #444;
+}
+
+.dark-theme ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Animazioni */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#messages > div {
+    animation: fadeIn 0.3s ease-out;
+}
